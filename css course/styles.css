@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  padding: 10%;
+  margin: 0;
+  font-size: 2rem;
+  text-decoration: none;
+  font-family: "Momo Signature", cursive;
+  background-color: antiquewhite;
+  /* background-image: url("../img/image\ copy.png"); */
+  background-position: top center;
+  min-height: 100vh;
+  background: fixed;
+  background-image: linear-gradient(#1a1a9983, rgb(221, 230, 231));
+}
+
+.profile {
+  size: 35%;
+  padding: 0;
+  margin: 0;
+}
+
+.profile-picture img {
+  width: 100%;
+  height: auto;
+  min-width: 200px;
+  border: 5px double dodgerblue;
+}
+/* p {
+  line-height: 1, 5;
+  letter-spacing: 0.5em;
+  text-align: justify;
+  word-spacing: 0.5em;
+  font-weight: bolder;
+  font-size: 1.2em;
+}
+h1 {
+  text-align: center;
+  font-size: 3em;
+  color: rgb(34, 34, 34);
+}
+
+a {
+  text-decoration: none;
+  color: blue;
+  cursor: not-allowed;
+}
+
+a:hover {
+  color: dodgerblue;
+}
+a:active {
+  color: purple;
+}
+ */

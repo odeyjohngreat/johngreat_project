@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="calc.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="calc">
+      <input id="bar" readonly />
+
+      <div class="text" id="display">
+        <button onclick="appendToBar('9')" class="numbers">9</button>
+        <button onclick="appendToBar('8')" class="numbers">8</button>
+        <button onclick="appendToBar('7')" class="numbers">7</button>
+        <button onclick="appendToBar('+')" class="signs">+</button><br />
+        <button onclick="appendToBar('6')" class="numbers">6</button>
+        <button onclick="appendToBar('5')" class="numbers">5</button>
+        <button onclick="appendToBar('4')" class="numbers">4</button>
+        <button onclick="appendToBar('-')" class="signs">-</button><br />
+        <button onclick="appendToBar('3')" class="numbers">3</button>
+        <button onclick="appendToBar('2')" class="numbers">2</button>
+        <button onclick="appendToBar('1')" class="numbers">1</button>
+        <button onclick="appendToBar('*')" class="signs">*</button><br />
+        <button onclick="appendToBar('0')" class="numbers">0</button>
+        <button onclick="appendToBar('.')" class="signs">.</button>
+        <button onclick="calculateResult('=')" class="signs">=</button>
+        <button onclick="appendToBar('/')" class="signs">/</button>
+        <button onclick="clearBar()" class="clear">C</button>
+      </div>
+    </div>
+    <script src="calc.js"></script>
+  </body>
+</html>

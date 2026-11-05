@@ -1,0 +1,107 @@
+/*BASIC RESET*/
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(120deg, #88bed3, #a7d9f7);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  color: rgb(0, 0, 0);
+  font-family: Arial, sans-serif;
+}
+
+.main-container {
+  text-align: center;
+  justify-content: center;
+  place-items: center;
+  width: 90%;
+  max-width: 500px;
+  background-color: #fff;
+  padding: 2rem;
+  box-shadow: 0 12px 23px rgba(34, 34, 34, 0.37);
+  border-radius: 16px;
+}
+
+h1 {
+  color: rgb(84, 221, 66);
+  padding: 1rem;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 0.7rem;
+  width: 100%;
+}
+
+input {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: rgb(84, 221, 66);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: rgb(60, 180, 40);
+}
+
+#bookmaker-list {
+  background: #f9f9f9d5;
+  list-style-type: none;
+  padding: 0;
+  margin-top: 1rem;
+  width: 100%;
+  margin-bottom: 0.5rem;
+}
+
+#bookmaker-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #ccc;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+#bookmaker-list a {
+  text-decoration: none;
+  color: rgb(94, 209, 74);
+}
+
+#bookmaker-list button {
+  background-color: rgb(255, 99, 71);
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#bookmaker-list button:hover {
+  background-color: rgb(167, 46, 22);
+  transform: translateX(-2px);
+}

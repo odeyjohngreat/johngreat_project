@@ -1,0 +1,49 @@
+body {
+  background-color: rgb(240, 69, 97);
+  text-align: center;
+  color: black;
+  font-family: "Arial", sans-serif;
+  font-size: 4vw;
+  font-weight: 100;
+  font-display: block;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+form {
+  margin: auto;
+  width: 70%;
+  padding: 10px;
+  border: 0.5px solid rgba(8, 8, 8, 0.274);
+  background-color: rgba(7, 134, 151, 0.822);
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  color: rgba(55, 207, 75, 0.568);
+}
+
+button {
+  background-color: rgb(25, 87, 223);
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 80%;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+}

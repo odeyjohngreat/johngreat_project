@@ -1,0 +1,17 @@
+<button onclick="clearDisplay()" class="clear">C</button>
+<button onclick="appendToDisplay('7')" class="numbers">7</button>
+<button onclick="appendToDisplay('8')" class="numbers">8</button>
+<button onclick="appendToDisplay('9')" class="numbers">9</button>
+<button onclick="appendToDisplay('+')" class="numbers">+</button><br />
+<button onclick="appendToDisplay('4')" class="signs">4</button>
+<button onclick="appendToDisplay('5')" class="signs">5</button>
+<button onclick="appendToDisplay('6')" class="signs">6</button>
+<button onclick="appendToDisplay('-')" class="signs">-</button><br />
+<button onclick="appendToDisplay('1')" class="signs">1</button>
+<button onclick="appendToDisplay('2')" class="signs">2</button>
+<button onclick="appendToDisplay('3')" class="signs">3</button>
+<button onclick="appendToDisplay('*')" class="signs">*</button><br />
+<button onclick="appendToDisplay('0')" class="signs">0</button>
+<button onclick="appendToDisplay('.')" class="signs">.</button>
+<button onclick="calculateResult('=')" class="signs">=</button>
+<button onclick="appendToDisplay('/')" class="signs">/</button>

@@ -1,0 +1,128 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap");
+ */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  place-items: center;
+  height: 100vh;
+  user-select: none;
+}
+#calc {
+  /*height: 79vh;*/
+  width: 30vw;
+  box-sizing: border-box;
+  background-color: #000000;
+  border-radius: 16px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  /*margin: 5rem;*/
+  padding: 1rem 1rem 1rem 1rem;
+  /*content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);*/
+}
+
+#bar {
+  height: 6vw;
+  width: 25vw;
+  background-color: #585a5cc2;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  color: rgba(206, 213, 219, 0.863);
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  overflow: scroll;
+}
+.text {
+  /*height: 67vh;*/
+  width: 28vw;
+  font-size: 24px;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #000000;
+  color: aliceblue;
+  transition: background-color 0.2s;
+  align-items: center;
+  justify-content: center;
+  display: inline;
+  min-height: 300px;
+  /*display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+/*button:hover {
+  background-color: hsla(0, 3%, 41%, 0.349);
+  transition: transform 0.3s;
+}*/
+
+.numbers {
+  height: 5vw;
+  width: 6vw;
+  place-content: right;
+  border-radius: 8px;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0.1rem;
+  background-color: rgba(151, 148, 148, 0.918);
+}
+
+.numbers:hover {
+  background-color: #b9a9a9ef;
+  transition: transform 0.3s;
+}
+
+.clear {
+  height: 5vw;
+  width: 6vw;
+  border-radius: 25%;
+  font-size: 1rem;
+  margin: 0.1rem;
+  background-color: #efad43;
+}
+.clear:hover {
+  background-color: red;
+  transition: transform 0.3s;
+}
+
+.signs {
+  height: 5vw;
+  width: 6vw;
+  place-content: right;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  justify-content: space-between;
+  margin: 0.1rem;
+  background-color: #efad43;
+}
+.signs:hover {
+  background-color: #f7c678fa;
+  transition: transform 0.3s;
+}
+
+@media (max-width: 760px) {
+  .calc {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+  /*.text {
+    height: 300px;
+  }*/
+}

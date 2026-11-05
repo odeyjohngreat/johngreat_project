@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  font-size: 3vw;
+  background-image: url(.//img/image\ copy.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  user-select: none;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 5vw;
+}
+.scoreboard {
+  display: grid;
+  padding: 5, 0, 0, 0;
+  /*   place-items: left; */
+  color: rgba(45, 73, 0, 0.575);
+  font-size: 5vw;
+}
+
+.timer {
+  padding: 0, 0, 0, 0;
+  margin: auto;
+  place-items: right;
+  text-align: right;
+}
+
+.borderbox {
+  width: 50vw;
+  height: 40vw;
+  /* padding: 20px;
+  margin: auto; */
+  border: 2px solid black;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  background-color: hsla(198, 46%, 77%, 0.212);
+}
+
+.one button,
+.two button,
+.three button,
+.four button {
+  height: 5vw;
+  width: 5vw;
+  border-radius: 50%;
+  font-size: 2rem;
+}
+
+.one {
+  position: absolute;
+  top: 5%;
+  left: 250px;
+  padding: 200px;
+  margin: auto;
+}
+
+.two {
+  position: absolute;
+  top: 5%;
+  right: 250px;
+  padding: 200px;
+  margin: auto;
+}
+
+.three {
+  position: absolute;
+  top: 12%;
+  left: 250px;
+  padding: 200px;
+  margin: auto;
+  padding-right: 0%;
+}
+.four {
+  position: absolute;
+  top: 12%;
+  right: 250px;
+  padding: 200px;
+  margin: auto;
+  padding-left: 0%;
+}
